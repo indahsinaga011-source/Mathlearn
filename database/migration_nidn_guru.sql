@@ -1,0 +1,1 @@
+-- Jalankan sekali pada database db_mathlearn.\nALTER TABLE guru ADD COLUMN nidn VARCHAR(30) NULL UNIQUE AFTER id_user;\n

@@ -1,0 +1,23 @@
+PERBAIKAN MATERI SISWA MATHLEARN
+
+Isi paket:
+1. siswa/dashboard.php       (ganti file dashboard siswa lama)
+2. siswa/materi/index.php    (halaman daftar materi terpublikasi)
+3. siswa/materi/baca.php     (halaman membaca materi)
+
+Cara pemasangan:
+1. Backup folder proyek C:\xampp\htdocs\mathlearn.
+2. Ekstrak paket ZIP.
+3. Salin folder siswa dari paket ke C:\xampp\htdocs\mathlearn\siswa.
+4. Izinkan Windows mengganti dashboard.php jika diminta.
+5. Jangan import ulang file SQL dan jangan hapus database.
+6. Login sebagai siswa, lalu klik Materi Matematika.
+
+Catatan:
+- Koneksi menggunakan config/database.php dengan variabel $conn (mysqli), sesuai file materi guru yang diberikan.
+- Akses memakai config/auth.php dan requireRole('siswa'), sesuai dashboard siswa yang diberikan.
+- Materi hanya ditampilkan jika status materi = 'publikasi'.
+- Jika materi belum memiliki pembatasan kelas di materi_kelas, materi publikasi ditampilkan untuk semua siswa.
+- Jika materi sudah ditautkan ke kelas melalui materi_kelas, hanya siswa pada kelas aktif tersebut yang dapat melihatnya.
+- Saat halaman baca dibuka, progres siswa dicatat pada tabel progres_belajar.
+- Tidak ada perubahan struktur database.

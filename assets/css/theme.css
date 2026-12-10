@@ -1,0 +1,352 @@
+/* MathLearn global theme extension: only colors change; layout remains untouched. */
+html[data-theme="dark"] {
+ color-scheme: dark;
+}
+html[data-theme="dark"] body,
+html[data-theme="dark"] .dashboard-body,
+html[data-theme="dark"] .admin-body { background:#101827 !important; color:#e7edf7 !important; }
+html[data-theme="dark"] main,
+html[data-theme="dark"] .admin-main,
+html[data-theme="dark"] .admin-content,
+html[data-theme="dark"] .dashboard-wrap,
+html[data-theme="dark"] .page,
+html[data-theme="dark"] .content,
+html[data-theme="dark"] .student-main { color:#e7edf7 !important; }
+html[data-theme="dark"] .admin-topbar,
+html[data-theme="dark"] .topbar,
+html[data-theme="dark"] .student-top,
+html[data-theme="dark"] .top-actions,
+html[data-theme="dark"] .topbar-user { background:#172338 !important; color:#e7edf7 !important; border-color:#293951 !important; }
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .stat-card,
+html[data-theme="dark"] .stat,
+html[data-theme="dark"] .workspace-card,
+html[data-theme="dark"] .panel,
+html[data-theme="dark"] .table-card,
+html[data-theme="dark"] .content-card,
+html[data-theme="dark"] .form-card,
+html[data-theme="dark"] .profile-chip,
+html[data-theme="dark"] .student-card,
+html[data-theme="dark"] .quiz-card,
+html[data-theme="dark"] .materi-card,
+html[data-theme="dark"] .media-card,
+html[data-theme="dark"] .simulation-card,
+html[data-theme="dark"] .white-card,
+html[data-theme="dark"] .admin-content > section,
+html[data-theme="dark"] .admin-content .card { background:#172338 !important; color:#e7edf7 !important; border-color:#293951 !important; }
+html[data-theme="dark"] table,
+html[data-theme="dark"] thead,
+html[data-theme="dark"] tbody,
+html[data-theme="dark"] tr { background:transparent !important; color:#e7edf7 !important; }
+html[data-theme="dark"] th { background:#202f47 !important; color:#b9c8dd !important; border-color:#293951 !important; }
+html[data-theme="dark"] td { color:#dce6f3 !important; border-color:#293951 !important; }
+html[data-theme="dark"] input,
+html[data-theme="dark"] textarea,
+html[data-theme="dark"] select { background:#202f47 !important; color:#e7edf7 !important; border-color:#3a4c66 !important; }
+html[data-theme="dark"] input::placeholder,
+html[data-theme="dark"] textarea::placeholder { color:#9baec7 !important; }
+html[data-theme="dark"] .muted,
+html[data-theme="dark"] small,
+html[data-theme="dark"] p,
+html[data-theme="dark"] label,
+html[data-theme="dark"] .crumb,
+html[data-theme="dark"] .page-subtitle { color:#aebed3; }
+html[data-theme="dark"] a:not(.sidebar-brand):not(.student-logo):not(.side-nav a):not(.sidebar-nav a) { color:inherit; }
+html[data-theme="dark"] .sidebar,
+html[data-theme="dark"] .teacher-sidebar,
+html[data-theme="dark"] .student-sidebar { /* preserve existing sidebar identity colors */ }
+html[data-theme="dark"] .admin-mini,
+html[data-theme="dark"] .sidebar-bottom,
+html[data-theme="dark"] .student-sidebar-bottom { border-color:#ffffff20 !important; }
+html[data-theme="dark"] .login-body { /* login is intentionally excluded from theme controls */ }
+.ml-theme-toggle {
+ width:34px;height:34px;min-width:34px;border-radius:50%;border:1px solid #dce5f1;
+ background:#f2f6fc;color:#375b88;display:inline-grid;place-items:center;
+ padding:0;cursor:pointer;font-size:15px;line-height:1;transition:background .18s,color .18s,border .18s;
+}
+.ml-theme-toggle:hover { background:#e5edfa; }
+html[data-theme="dark"] .ml-theme-toggle { background:#26354a;color:#f5d77a;border-color:#40516a; }
+html[data-theme="dark"] .ml-theme-toggle:hover { background:#34455d; }
+.ml-theme-toggle:focus-visible { outline:2px solid #22b8cf;outline-offset:2px; }
+
+/* Dark mode readability fix: keep colorful dashboard panels colorful and
+   restore readable foreground colors. This changes colors only, not layout. */
+html[data-theme="dark"] .feature-card,
+html[data-theme="dark"] .workspace-card,
+html[data-theme="dark"] .lesson-card,
+html[data-theme="dark"] .quick-link-card,
+html[data-theme="dark"] .challenge-card,
+html[data-theme="dark"] .explore-card,
+html[data-theme="dark"] .learning-card,
+html[data-theme="dark"] .progress-panel,
+html[data-theme="dark"] .progress-bubble,
+html[data-theme="dark"] .objective-box,
+html[data-theme="dark"] .summary-box,
+html[data-theme="dark"] .info-note,
+html[data-theme="dark"] .quick-symbol,
+html[data-theme="dark"] .stat-icon,
+html[data-theme="dark"] .feature-icon {
+  background: revert !important;
+  color: #26364f !important;
+  border-color: #dce5f3 !important;
+}
+html[data-theme="dark"] .feature-card h3,
+html[data-theme="dark"] .feature-card p,
+html[data-theme="dark"] .feature-card .arrow,
+html[data-theme="dark"] .workspace-card h3,
+html[data-theme="dark"] .workspace-card p,
+html[data-theme="dark"] .workspace-card .card-number,
+html[data-theme="dark"] .workspace-card .card-bottom,
+html[data-theme="dark"] .lesson-card h3,
+html[data-theme="dark"] .lesson-card p,
+html[data-theme="dark"] .progress-panel h3,
+html[data-theme="dark"] .progress-panel p,
+html[data-theme="dark"] .progress-meta,
+html[data-theme="dark"] .progress-bubble strong,
+html[data-theme="dark"] .progress-bubble small,
+html[data-theme="dark"] .objective-box p,
+html[data-theme="dark"] .summary-box,
+html[data-theme="dark"] .info-note p,
+html[data-theme="dark"] .info-note strong {
+  color: #26364f !important;
+}
+html[data-theme="dark"] .teacher-hero,
+html[data-theme="dark"] .hero-student,
+html[data-theme="dark"] .welcome-banner,
+html[data-theme="dark"] .materi-hero,
+html[data-theme="dark"] .lesson-hero,
+html[data-theme="dark"] .hero {
+  color: #ffffff !important;
+  background: revert !important;
+}
+html[data-theme="dark"] .teacher-hero h1,
+html[data-theme="dark"] .teacher-hero p,
+html[data-theme="dark"] .teacher-hero .hero-kicker,
+html[data-theme="dark"] .hero-student h1,
+html[data-theme="dark"] .hero-student p,
+html[data-theme="dark"] .welcome-banner h2,
+html[data-theme="dark"] .welcome-banner p,
+html[data-theme="dark"] .welcome-banner .banner-label,
+html[data-theme="dark"] .materi-hero h1,
+html[data-theme="dark"] .materi-hero p,
+html[data-theme="dark"] .lesson-hero h1,
+html[data-theme="dark"] .lesson-hero .hero-meta,
+html[data-theme="dark"] .hero h1,
+html[data-theme="dark"] .hero p {
+  color: #ffffff !important;
+}
+
+
+/* FINAL DARK MODE COLOR + CONTRAST PATCH
+   Preserve colored dashboard panels and ensure their text remains readable.
+   Layout and component structure are intentionally unchanged. */
+html[data-theme="dark"] .feature-card.material,
+html[data-theme="dark"] .workspace-card.material-card,
+html[data-theme="dark"] .lesson-card,
+html[data-theme="dark"] .quick-link-card {
+  background: linear-gradient(135deg,#e8e6ff,#f3f1ff) !important;
+  color: #243653 !important;
+  border-color: #d9d8f7 !important;
+}
+html[data-theme="dark"] .feature-card.media,
+html[data-theme="dark"] .workspace-card.media-card,
+html[data-theme="dark"] .workspace-card.simulation-card,
+html[data-theme="dark"] .challenge-card {
+  background: linear-gradient(135deg,#dcfbf2,#edfff8) !important;
+  color: #23443e !important;
+  border-color: #c8f1e4 !important;
+}
+html[data-theme="dark"] .feature-card.sim,
+html[data-theme="dark"] .workspace-card.quiz-card,
+html[data-theme="dark"] .learning-card,
+html[data-theme="dark"] .objective-box {
+  background: linear-gradient(135deg,#fff0d7,#fff8e9) !important;
+  color: #51402b !important;
+  border-color: #f4dfbd !important;
+}
+html[data-theme="dark"] .feature-card h3,
+html[data-theme="dark"] .feature-card p,
+html[data-theme="dark"] .feature-card a,
+html[data-theme="dark"] .feature-card .arrow,
+html[data-theme="dark"] .workspace-card h3,
+html[data-theme="dark"] .workspace-card p,
+html[data-theme="dark"] .workspace-card a,
+html[data-theme="dark"] .workspace-card .card-number,
+html[data-theme="dark"] .workspace-card .card-bottom,
+html[data-theme="dark"] .lesson-card h3,
+html[data-theme="dark"] .lesson-card p,
+html[data-theme="dark"] .lesson-card a,
+html[data-theme="dark"] .quick-link-card h3,
+html[data-theme="dark"] .quick-link-card p,
+html[data-theme="dark"] .quick-link-card a {
+  color: #26364f !important;
+}
+html[data-theme="dark"] .progress-panel,
+html[data-theme="dark"] .progress-bubble,
+html[data-theme="dark"] .summary-box,
+html[data-theme="dark"] .info-note,
+html[data-theme="dark"] .quick-panel {
+  background: linear-gradient(135deg,#e9efff,#f6f8ff) !important;
+  color: #26364f !important;
+  border-color: #d5e0f3 !important;
+}
+html[data-theme="dark"] .progress-panel *,
+html[data-theme="dark"] .progress-bubble *,
+html[data-theme="dark"] .summary-box *,
+html[data-theme="dark"] .info-note *,
+html[data-theme="dark"] .quick-panel * {
+  color: #26364f !important;
+}
+html[data-theme="dark"] .admin-content .panel,
+html[data-theme="dark"] .admin-content .stat-card,
+html[data-theme="dark"] .admin-content .quick-link {
+  background: #202f47 !important;
+  color: #e7edf7 !important;
+  border-color: #354966 !important;
+}
+html[data-theme="dark"] .admin-content .panel *,
+html[data-theme="dark"] .admin-content .stat-card *,
+html[data-theme="dark"] .admin-content .quick-link * {
+  color: #e7edf7 !important;
+}
+html[data-theme="dark"] .admin-content .quick-symbol {
+  background: linear-gradient(135deg,#dcecff,#e9e4ff) !important;
+  color: #26364f !important;
+}
+
+/* UNIVERSAL DASHBOARD DARK-MODE CONTRAST: Student, Teacher and Admin.
+   Keep colored cards visually colorful, but enforce readable text contrast.
+   No layout, spacing, sizing, structure or functionality changes. */
+html[data-theme="dark"] .student-main .feature-card.material,
+html[data-theme="dark"] .student-main .workspace-card.material-card,
+html[data-theme="dark"] .student-main .lesson-card,
+html[data-theme="dark"] .student-main .quick-link-card,
+html[data-theme="dark"] .teacher-main .workspace-card.material-card,
+html[data-theme="dark"] .teacher-main .workspace-card.media-card,
+html[data-theme="dark"] .teacher-main .workspace-card.simulation-card,
+html[data-theme="dark"] .teacher-main .workspace-card.quiz-card,
+html[data-theme="dark"] .teacher-main .quick-link,
+html[data-theme="dark"] .admin-main .quick-link,
+html[data-theme="dark"] .admin-content .quick-link {
+  background:linear-gradient(135deg,#e8eaff,#f5f4ff) !important;
+  color:#26364f !important;
+  border-color:#d8def3 !important;
+}
+html[data-theme="dark"] .student-main .feature-card.media,
+html[data-theme="dark"] .student-main .workspace-card.media-card,
+html[data-theme="dark"] .student-main .workspace-card.simulation-card,
+html[data-theme="dark"] .student-main .challenge-card,
+html[data-theme="dark"] .teacher-main .workspace-card.media-card,
+html[data-theme="dark"] .teacher-main .workspace-card.simulation-card {
+  background:linear-gradient(135deg,#d9fbf1,#edfff8) !important;
+  color:#21483f !important;
+  border-color:#c6f0e2 !important;
+}
+html[data-theme="dark"] .student-main .feature-card.sim,
+html[data-theme="dark"] .student-main .workspace-card.quiz-card,
+html[data-theme="dark"] .student-main .learning-card,
+html[data-theme="dark"] .student-main .objective-box,
+html[data-theme="dark"] .teacher-main .workspace-card.quiz-card {
+  background:linear-gradient(135deg,#fff0d8,#fff8ec) !important;
+  color:#51402b !important;
+  border-color:#f3dfbf !important;
+}
+html[data-theme="dark"] .student-main .feature-card h3,
+html[data-theme="dark"] .student-main .feature-card p,
+html[data-theme="dark"] .student-main .feature-card a,
+html[data-theme="dark"] .student-main .feature-card .arrow,
+html[data-theme="dark"] .student-main .workspace-card h3,
+html[data-theme="dark"] .student-main .workspace-card p,
+html[data-theme="dark"] .student-main .workspace-card a,
+html[data-theme="dark"] .student-main .workspace-card .card-number,
+html[data-theme="dark"] .student-main .workspace-card .card-bottom,
+html[data-theme="dark"] .student-main .lesson-card h3,
+html[data-theme="dark"] .student-main .lesson-card p,
+html[data-theme="dark"] .student-main .lesson-card a,
+html[data-theme="dark"] .student-main .quick-link-card h3,
+html[data-theme="dark"] .student-main .quick-link-card p,
+html[data-theme="dark"] .student-main .quick-link-card a,
+html[data-theme="dark"] .student-main .challenge-card h3,
+html[data-theme="dark"] .student-main .challenge-card p,
+html[data-theme="dark"] .student-main .challenge-card a,
+html[data-theme="dark"] .teacher-main .workspace-card h3,
+html[data-theme="dark"] .teacher-main .workspace-card p,
+html[data-theme="dark"] .teacher-main .workspace-card a,
+html[data-theme="dark"] .teacher-main .workspace-card .card-number,
+html[data-theme="dark"] .teacher-main .workspace-card .card-bottom,
+html[data-theme="dark"] .teacher-main .quick-link h3,
+html[data-theme="dark"] .teacher-main .quick-link p,
+html[data-theme="dark"] .teacher-main .quick-link a,
+html[data-theme="dark"] .admin-main .quick-link h3,
+html[data-theme="dark"] .admin-main .quick-link p,
+html[data-theme="dark"] .admin-main .quick-link a,
+html[data-theme="dark"] .admin-content .quick-link h3,
+html[data-theme="dark"] .admin-content .quick-link p,
+html[data-theme="dark"] .admin-content .quick-link a {
+  color:#26364f !important;
+}
+/* Neutral panels/cards in all dashboards use dark surfaces and light text. */
+html[data-theme="dark"] .student-main .progress-panel,
+html[data-theme="dark"] .student-main .progress-bubble,
+html[data-theme="dark"] .student-main .summary-box,
+html[data-theme="dark"] .student-main .info-note,
+html[data-theme="dark"] .teacher-main .panel,
+html[data-theme="dark"] .teacher-main .stat-card,
+html[data-theme="dark"] .teacher-main .profile-chip,
+html[data-theme="dark"] .admin-main .panel,
+html[data-theme="dark"] .admin-main .stat-card,
+html[data-theme="dark"] .admin-main .table-wrap,
+html[data-theme="dark"] .admin-content .panel,
+html[data-theme="dark"] .admin-content .stat-card,
+html[data-theme="dark"] .admin-content .table-wrap {
+  background:#1b2a40 !important;
+  color:#e8eef8 !important;
+  border-color:#344963 !important;
+}
+html[data-theme="dark"] .student-main .progress-panel *,
+html[data-theme="dark"] .student-main .progress-bubble *,
+html[data-theme="dark"] .student-main .summary-box *,
+html[data-theme="dark"] .student-main .info-note *,
+html[data-theme="dark"] .teacher-main .panel *,
+html[data-theme="dark"] .teacher-main .stat-card *,
+html[data-theme="dark"] .teacher-main .profile-chip *,
+html[data-theme="dark"] .admin-main .panel *,
+html[data-theme="dark"] .admin-main .stat-card *,
+html[data-theme="dark"] .admin-main .table-wrap *,
+html[data-theme="dark"] .admin-content .panel *,
+html[data-theme="dark"] .admin-content .stat-card *,
+html[data-theme="dark"] .admin-content .table-wrap * {
+  color:#e8eef8 !important;
+}
+/* Keep icon tiles vivid, with dark icon foreground where appropriate. */
+html[data-theme="dark"] .student-main .feature-icon,
+html[data-theme="dark"] .teacher-main .card-icon,
+html[data-theme="dark"] .admin-main .stat-icon,
+html[data-theme="dark"] .admin-content .stat-icon {
+  filter:none !important;
+}
+
+/* MathLearn icon polish — colorful, dimensional icon badges across Admin, Guru and Siswa */
+.nav-ico,.ps-ico,.nav-icon{
+  width:34px!important;height:34px!important;min-width:34px!important;
+  display:inline-flex!important;align-items:center!important;justify-content:center!important;
+  border-radius:11px!important;font-size:17px!important;line-height:1!important;
+  background:linear-gradient(145deg,#ffffff24,#ffffff0b)!important;
+  border:1px solid #ffffff20!important;
+  box-shadow:inset 0 1px 0 #ffffff20,0 4px 10px #07152b20!important;
+  transition:transform .2s ease,filter .2s ease,background .2s ease!important;
+}
+.student-nav a:hover .nav-ico,.persistent-sidebar nav a:hover .ps-ico,
+.student-nav a.active .nav-ico,.persistent-sidebar nav a.active .ps-ico,
+.student-nav a[aria-current="page"] .nav-ico,.persistent-sidebar nav a[aria-current="page"] .ps-ico,
+nav a:hover .nav-icon,nav a.active .nav-icon{transform:translateY(-1px) scale(1.06);filter:brightness(1.15)}
+.nav-ico,.ps-ico,.nav-icon{color:#fff!important;text-shadow:0 1px 2px #0002}
+.stat-icon,.feature-icon,.card-icon{box-shadow:inset 0 1px 0 #ffffff90,0 7px 15px #25375d10!important;border:1px solid #ffffff70!important;transition:transform .2s ease,box-shadow .2s ease!important}
+.stat-card:hover .stat-icon,.feature-card:hover .feature-icon,.card:hover .card-icon{transform:translateY(-2px) rotate(-3deg);box-shadow:0 10px 18px #4f60cf20!important}
+/* Sidebar icon colors, aligned with the MathLearn learning palette */
+.student-nav a:nth-child(1) .nav-ico,.persistent-sidebar nav a:nth-child(1) .ps-ico{background:linear-gradient(135deg,#6978ff,#4e59db)!important}
+.student-nav a:nth-child(2) .nav-ico,.persistent-sidebar nav a:nth-child(2) .ps-ico{background:linear-gradient(135deg,#35c8b5,#159caa)!important}
+.student-nav a:nth-child(3) .nav-ico,.persistent-sidebar nav a:nth-child(3) .ps-ico{background:linear-gradient(135deg,#ffb86c,#ff8a75)!important}
+.student-nav a:nth-child(4) .nav-ico,.persistent-sidebar nav a:nth-child(4) .ps-ico{background:linear-gradient(135deg,#9b8cff,#7463df)!important}
+.student-nav a:nth-child(5) .nav-ico,.persistent-sidebar nav a:nth-child(5) .ps-ico{background:linear-gradient(135deg,#ffd66f,#f2a53c)!important}
+@media(max-width:760px){.nav-ico,.ps-ico,.nav-icon{width:29px!important;height:29px!important;min-width:29px!important;border-radius:9px!important}}

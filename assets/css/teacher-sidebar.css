@@ -1,0 +1,18 @@
+/* Shared teacher sidebar. Scoped styles only; existing page components remain untouched. */
+.ml-teacher-sidebar{position:fixed;inset:0 auto 0 0;width:225px;z-index:1000;display:flex;flex-direction:column;padding:20px 16px 15px;background:linear-gradient(180deg,#142b4b 0%,#1b3b68 55%,#234a7d 100%);color:#fff;box-shadow:8px 0 28px rgba(10,30,60,.08);overflow-y:auto}
+.ml-teacher-brand{display:flex;align-items:center;gap:11px;padding:0 8px 24px;color:#fff;text-decoration:none}
+.ml-teacher-brand-mark{width:42px;height:42px;display:grid;place-items:center;flex:0 0 auto;border-radius:14px;background:linear-gradient(135deg,#168ee5,#36c2d1);box-shadow:0 7px 18px rgba(45,156,223,.28);font-size:21px;font-weight:900}
+.ml-teacher-brand-text{display:flex;flex-direction:column;gap:3px}.ml-teacher-brand-text strong{font-size:15px;font-weight:800;letter-spacing:-.3px}.ml-teacher-brand-text small{font-size:8px;color:#a8c4e6;letter-spacing:.7px;font-weight:700}
+.ml-teacher-menu-label{padding:12px 10px 10px;color:#9db8dc;font-size:9px;font-weight:800;letter-spacing:1.2px}
+.ml-teacher-nav{display:flex;flex-direction:column;gap:7px}
+.ml-teacher-nav-item{display:flex;align-items:center;gap:10px;min-height:49px;padding:8px 10px;border-radius:13px;color:#e5efff;text-decoration:none;font-size:11px;font-weight:750;transition:background .18s,transform .18s,box-shadow .18s}
+.ml-teacher-nav-item:hover{background:rgba(255,255,255,.09);transform:translateX(2px)}
+.ml-teacher-nav-item.active{background:linear-gradient(105deg,#5b65ee,#6b63e9);color:#fff;box-shadow:0 8px 18px rgba(87,93,230,.28)}
+.ml-teacher-nav-icon{width:34px;height:34px;display:grid;place-items:center;flex:0 0 auto;border-radius:11px;background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.06));border:1px solid rgba(255,255,255,.12);font-size:15px;box-shadow:inset 0 1px rgba(255,255,255,.08)}.ml-teacher-nav-item.active .ml-teacher-nav-icon{background:rgba(255,255,255,.15);border-color:rgba(255,255,255,.2)}
+.ml-teacher-sidebar-bottom{margin-top:auto;padding-top:20px}.ml-teacher-profile{display:flex;align-items:center;gap:9px;padding:9px;border:1px solid rgba(255,255,255,.1);border-radius:13px;background:rgba(255,255,255,.06)}
+.ml-teacher-avatar{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:linear-gradient(135deg,#dceaff,#b8d2ff);color:#2c5fa8;font-size:13px;font-weight:800;flex:0 0 auto}.ml-teacher-profile-text{min-width:0;display:flex;flex-direction:column;gap:3px}.ml-teacher-profile-text strong{font-size:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ml-teacher-profile-text small{font-size:8px;color:#b9d0ec}.ml-teacher-logout{display:block;padding:13px 8px 0;color:#c5d8f0;text-decoration:none;font-size:10px;font-weight:700}.ml-teacher-logout:hover{color:#fff}
+body.dashboard-body{padding-left:225px}
+body.dashboard-body>.topbar{margin-left:0;width:100%;padding-left:4%;padding-right:4%}
+body.dashboard-body>.dashboard-wrap,body.dashboard-body>.wrap{width:calc(100% - 48px)!important;max-width:1200px!important;margin:34px 24px 50px!important}
+body.dashboard-body>.dashboard-wrap{margin-top:34px!important}
+@media(max-width:760px){.ml-teacher-sidebar{width:190px;padding:15px 11px}.ml-teacher-nav-item{font-size:10px;gap:8px;padding:7px}.ml-teacher-nav-icon{width:30px;height:30px}body.dashboard-body{padding-left:190px}body.dashboard-body>.dashboard-wrap,body.dashboard-body>.wrap{width:calc(100% - 28px)!important;margin:22px 14px 35px!important}body.dashboard-body>.topbar{padding-left:14px;padding-right:14px}}
